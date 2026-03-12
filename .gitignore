@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 *.pyo
+*.py[codz]
 
 # Generated audio samples (large binary files, regenerable from session logs)
 samples/
@@ -27,3 +28,23 @@ venv/
 *.egg-info/
 dist/
 build/
+*.egg
+
+# Unit test / coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.tox/
+.nox/
+
+# Sphinx documentation
+docs/_build/
+
+# Type checkers
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Ruff
+.ruff_cache/

@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "session_name": "mood_demo",
+    "created_at": "2026-02-04T17:17:03.498830",
+    "sample_rate": 44100,
+    "root_frequency": 440.0,
+    "description": "Demo of emotion-based API"
+  },
+  "entries": [
+    {
+      "type": "tone",
+      "index": 0,
+      "timestamp": "2026-02-04T17:17:03.498830",
+      "params": {
+        "moods": [
+          "bright"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 538.5835590540484
+      }
+    },
+    {
+      "type": "tone",
+      "index": 1,
+      "timestamp": "2026-02-04T17:17:03.498830",
+      "params": {
+        "moods": [
+          "dark"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 269.2917795270242
+      }
+    },
+    {
+      "type": "tone",
+      "index": 2,
+      "timestamp": "2026-02-04T17:17:03.498830",
+      "params": {
+        "moods": [
+          "warm"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 359.46139971304194
+      }
+    },
+    {
+      "type": "tone",
+      "index": 3,
+      "timestamp": "2026-02-04T17:17:03.498830",
+      "params": {
+        "moods": [
+          "building"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 380.83608684270297
+      }
+    },
+    {
+      "type": "tone",
+      "index": 4,
+      "timestamp": "2026-02-04T17:17:03.514459",
+      "params": {
+        "moods": [
+          "tense"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 369.99442271163446
+      }
+    },
+    {
+      "type": "tone",
+      "index": 5,
+      "timestamp": "2026-02-04T17:17:03.515219",
+      "params": {
+        "moods": [
+          "anxious"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 523.2511306011972
+      }
+    },
+    {
+      "type": "tone",
+      "index": 6,
+      "timestamp": "2026-02-04T17:17:03.515219",
+      "params": {
+        "moods": [
+          "ominous"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 261.6255653005986
+      }
+    },
+    {
+      "type": "tone",
+      "index": 7,
+      "timestamp": "2026-02-04T17:17:03.515219",
+      "params": {
+        "moods": [
+          "dark",
+          "tense"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 369.99442271163446
+      }
+    },
+    {
+      "type": "tone",
+      "index": 8,
+      "timestamp": "2026-02-04T17:17:03.516223",
+      "params": {
+        "moods": [
+          "warm",
+          "building"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 380.83608684270297
+      }
+    },
+    {
+      "type": "wave",
+      "index": 9,
+      "timestamp": "2026-02-04T17:17:03.525227",
+      "params": {
+        "wave_type": "harmonic",
+        "frequency": 440.0,
+        "duration": 2.0,
+        "mood": "root"
+      }
+    },
+    {
+      "type": "tone",
+      "index": 10,
+      "timestamp": "2026-02-04T17:17:03.525227",
+      "params": {
+        "moods": [
+          "bright"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 538.5835590540484
+      }
+    },
+    {
+      "type": "wave",
+      "index": 11,
+      "timestamp": "2026-02-04T17:17:03.529222",
+      "params": {
+        "wave_type": "harmonic",
+        "frequency": 538.5835590540484,
+        "duration": 2.0,
+        "mood": "bright"
+      }
+    },
+    {
+      "type": "tone",
+      "index": 12,
+      "timestamp": "2026-02-04T17:17:03.529222",
+      "params": {
+        "moods": [
+          "dark"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 269.2917795270242
+      }
+    },
+    {
+      "type": "wave",
+      "index": 13,
+      "timestamp": "2026-02-04T17:17:03.533217",
+      "params": {
+        "wave_type": "harmonic",
+        "frequency": 269.2917795270242,
+        "duration": 2.0,
+        "mood": "dark"
+      }
+    },
+    {
+      "type": "tone",
+      "index": 14,
+      "timestamp": "2026-02-04T17:17:03.533217",
+      "params": {
+        "moods": [
+          "tense"
+        ],
+        "intensity": 0.5
+      },
+      "result": {
+        "frequency": 369.99442271163446
+      }
+    },
+    {
+      "type": "wave",
+      "index": 15,
+      "timestamp": "2026-02-04T17:17:03.538216",
+      "params": {
+        "wave_type": "harmonic",
+        "frequency": 369.99442271163446,
+        "duration": 2.0,
+        "mood": "tense"
+      }
+    },
+    {
+      "type": "wave",
+      "index": 16,
+      "timestamp": "2026-02-04T17:17:03.543237",
+      "params": {
+        "wave_type": "harmonic",
+        "frequency": 440.0,
+        "duration": 2.0,
+        "mood": "root"
+      }
+    },
+    {
+      "type": "operation",
+      "index": 17,
+      "timestamp": "2026-02-04T17:17:03.544224",
+      "params": {
+        "operation": "append",
+        "input_indices": [
+          9,
+          11,
+          13,
+          15,
+          16
+        ],
+        "description": "Mood progression sequence"
+      }
+    },
+    {
+      "type": "output",
+      "index": 18,
+      "timestamp": "2026-02-04T17:17:14.157781",
+      "params": {
+        "filename": "mood_demo_44100Hz.wav",
+        "source_index": null
+      }
+    }
+  ]
+}
